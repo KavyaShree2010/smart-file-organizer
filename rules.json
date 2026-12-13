@@ -1,0 +1,16 @@
+{
+  "categories": {
+    "Images": [".jpg", ".jpeg", ".png", ".gif", ".bmp", ".svg", ".webp", ".heic"],
+    "Documents": [".pdf", ".doc", ".docx", ".txt", ".rtf", ".odt", ".md"],
+    "Spreadsheets": [".xls", ".xlsx", ".csv", ".ods"],
+    "Presentations": [".ppt", ".pptx", ".key", ".odp"],
+    "Videos": [".mp4", ".mov", ".avi", ".mkv", ".webm"],
+    "Audio": [".mp3", ".wav", ".aac", ".flac", ".m4a"],
+    "Archives": [".zip", ".rar", ".7z", ".tar", ".gz"],
+    "Code": [".py", ".js", ".ts", ".java", ".c", ".cpp", ".html", ".css", ".json", ".sql"],
+    "Installers": [".exe", ".msi", ".dmg", ".apk", ".deb"]
+  },
+  "other_folder": "Others",
+  "duplicates_folder": "Duplicates",
+  "ignore": ["desktop.ini", ".ds_store", "thumbs.db"]
+}
